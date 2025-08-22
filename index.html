@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Zyra.</title>
+<link rel="stylesheet" href="style.css"/>
+<script defer src="data/products.js"></script>
+<script defer src="script.js"></script>
+</head><body>
+
+<nav class="nav">
+  <div class="inner container">
+    <a class="brand" href="index.html">zy<span>ra</span>.</a>
+    <div class="search">
+      <input id="searchInput" placeholder="Search products..." />
+      <button class="btn ghost" onclick="setLocation()">Deliver to: <span id="deliverTo">Set</span></button>
+      <button class="btn ghost" onclick="location='orders.html'">Orders</button>
+      <button class="btn" onclick="location='login.html'">Account</button>
+      <button class="btn ghost" onclick="location='cart.html'">Cart (<span id="navCartCount">0</span>)</button>
+    </div>
+  </div>
+</nav>
+
+<section class="container">
+  <div class="hero">
+    <div>
+      <h1>Everything you need.</h1>
+      <p class="muted"></p>
+    </div>
+    <div class="row"><span class="badge">Fast • Responsive • Optimized</span></div>
+  </div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-tab="all">All</button>
+    <button class="tab" data-tab="bestseller">Bestsellers</button>
+    <button class="tab" data-tab="deal">Deals</button>
+    <button class="tab" data-tab="clothing">Clothing</button>
+    <button class="tab" data-tab="electronics">Electronics</button>
+  </div>
+
+  <div class="filters">
+    <div class="filter-box">
+      <div class="filter-title">Price (₹)</div>
+      <div class="row">
+        <input id="minPrice" type="number" placeholder="Min" style="width:110px"/>
+        <input id="maxPrice" type="number" placeholder="Max" style="width:110px"/>
+      </div>
+    </div>
+    <div class="filter-box">
+      <div class="filter-title">Color</div>
+      <div id="colorChips" class="row"></div>
+    </div>
+    <div class="filter-box">
+      <div class="filter-title">Size</div>
+      <div id="sizeChips" class="row"></div>
+    </div>
+    <button class="btn" id="applyFilters">Apply Filters</button>
+    <button class="btn ghost" id="clearFilters">Clear</button>
+  </div>
+
+  <div id="cards" class="grid" aria-live="polite"></div>
+</section>
+
+<footer class="footer container">
+  <div>© 2025 Zyra.</div>
+</footer>
+
+</body></html>

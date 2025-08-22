@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Account</title>
+<link rel="stylesheet" href="style.css"/>
+<script defer src="data/products.js"></script>
+<script defer src="script.js"></script>
+</head><body>
+
+<nav class="nav">
+  <div class="inner container">
+    <a class="brand" href="index.html">zy<span>ra</span>.</a>
+    <div class="search">
+      <input id="searchInput" placeholder="Search products..." />
+      <button class="btn ghost" onclick="setLocation()">Deliver to: <span id="deliverTo">Set</span></button>
+      <button class="btn ghost" onclick="location='orders.html'">Orders</button>
+      <button class="btn" onclick="location='login.html'">Account</button>
+      <button class="btn ghost" onclick="location='cart.html'">Cart (<span id="navCartCount">0</span>)</button>
+    </div>
+  </div>
+</nav>
+
+<section class="container">
+  <div class="form">
+    <h2>Login</h2>
+    <input id="loginEmail" placeholder="Email or phone"/>
+    <input id="loginPass" type="password" placeholder="Password"/>
+    <button class="btn" onclick="login()">Login</button>
+    <p class="muted">No account? <a href="#" onclick="toggleSignup(true)">Create one</a></p>
+  </div>
+  <div class="form" id="signupBox" style="display:none">
+    <h2>Sign Up</h2>
+    <input id="signupName" placeholder="Full name"/>
+    <input id="signupEmail" placeholder="Email or phone"/>
+    <input id="signupPass" type="password" placeholder="Password"/>
+    <button class="btn" onclick="signup()">Create Account</button>
+    <p class="muted"><a href="#" onclick="toggleSignup(false)">Back to login</a></p>
+  </div>
+  <div class="form" id="accountBox" style="display:none">
+    <h2>Your Account</h2>
+    <p id="accountInfo" class="muted"></p>
+    <button class="btn" onclick="logout()">Logout</button>
+  </div>
+</section>
+
+<footer class="footer container">
+  <div>© 2025 Zyra.</div>
+</footer>
+
+</body></html>
